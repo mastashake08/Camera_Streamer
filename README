@@ -1,0 +1,33 @@
+This code is for a Seeed S3 Sense with mic and video
+https://wiki.seeedstudio.com/xiao_esp32s3_camera_usage/
+https://wiki.seeedstudio.com/xiao_esp32s3_pin_multiplexing/
+
+Below is an overview of the functional pins for the XIAO ESP32S3.
+
+Pin Number	Function Description
+-- PDM Microphone Pins --
+GPIO 41	PDM Microphone DATA
+GPIO 42	PDM Microphone CLK
+-- MicrSD Card SPI Pins --
+GPIO 21	MicroSD SPI CS
+D8 / A8 / Qt7 / GPIO7	MicroSD SPI SCK
+D9 / A9 / Qt8 / GPIO8	MicroSD SPI MISO
+D10 / A10 / Qt9 / GPIO9	MicroSD SPI MOSI
+-- Camera Pins --
+GPIO 10	XMCLK
+GPIO 11	DVP_Y8
+GPIO 12	DVP_Y7
+GPIO 13	DVP_PCLK
+GPIO 14	DVP_Y6
+GPIO 15	DVP_Y2
+GPIO 16	DVP_Y5
+GPIO 17	DVP_Y3
+GPIO 18	DVP_Y4
+GPIO 38	DVP_VSYNC
+GPIO 39	Camera SCL
+GPIO 40	Camera SDA
+GPIO 47	DVP_HREF
+GPIO 48	DVP_Y9
+
+
+This app will connect to an existing network and stream the video/audio
